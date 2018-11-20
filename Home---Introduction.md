@@ -1,7 +1,7 @@
-# Proposal for a Graduate Project for MS in Computer Science
 # Physics in Motion
-# Cheryl Nielsen, October 29, 2018
-
+by Cheryl Nielsen
+Graduate Project for MS in Computer Science, San Francisco State University, 2019
+***
 ## Introduction
 
 Many students drop out of classes in Physics and Engineering due to the high level of difficulty in understanding these topics.  The online tutorials available are frequently static and unsatisfactory.  The typical tutorial usually consists of reading material (like a textbook with hyperlinks) or videos (classroom lectures or simple animations).  While this can be helpful, it still relies on the traditional rote memorization of a problem type and solution formula.  I believe that a different approach is needed to make the material easier to understand.  
