@@ -1,5 +1,5 @@
 # Physics in Motion
-by Cheryl Nielsen
+## by Cheryl Nielsen
 Graduate Project for MS in Computer Science, San Francisco State University, 2019
 ***
 ## Introduction
