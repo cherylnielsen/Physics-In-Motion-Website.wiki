@@ -51,7 +51,7 @@ Ratings
 o	Rate a tutorial lab (available after verified use of the lab)
 o	Rate a section (anonymously)
 o	Flag a rating comment for review as inappropriate
-Use case: professor member
+### Use case: professor member
 •	All actions available to visitors (see above list)
 •	Membership
 o	Sign in
@@ -95,7 +95,7 @@ o	Report tutorial lab bugs
 •	Ratings
 o	Rate a tutorial lab (available after verified use of the lab by the professor or their section students)
 o	Flag a rating comment for review as inappropriate
-Use case: administrator member
+### Use case: administrator member
 •	All actions available to visitors (see above list)
 •	Membership
 o	Sign in
@@ -123,7 +123,7 @@ o	Receive bug report notices from visitors and members
 o	Monitor ratings for potential problems or bugs or suggestions
 o	Respond to member comments in ratings
 o	Monitor ratings for inappropriate comments
-Use case: all web pages
+### Use case: all web pages
 •	Header 
 o	Name of project (this also acts as a link to home page)
 o	Links to sign in & sign out
@@ -143,7 +143,7 @@ o	Main content for that web page
 •	Footer
 o	Legal statement re student project
 o	Links to GitHub & SFSU
-Use case: home page (index page)
+### Use case: home page (index page)
 •	Header / navigation links / quote / footer
 •	Main section
 o	Project summary with tutorial lab images
@@ -154,7 +154,7 @@ o	List of new tutorial labs
 	Lab status (new, development, …)
 	Average student rating for the lab
 	Average professor rating for the lab
-Use case: tutorial lab list page
+### Use case: tutorial lab list page
 •	Header / navigation links / quote / footer
 •	Main section
 o	Grid of all tutorial labs 
@@ -167,7 +167,7 @@ o	For each tutorial lab
 	Lab status (new, in development, …)
 	Average student rating for the lab
 	Average professor rating for the lab
-Use case: tutorial lab information page
+### Use case: tutorial lab information page
 •	Header / navigation links / quote / footer
 •	Main section
 o	Link to start the lab?
@@ -182,7 +182,7 @@ o	Key topics
 o	Key equations
 o	Full description
 o	Lab instructions
-Use case: registration page
+### Use case: registration page
 •	Header / navigation links / quote / footer
 •	Main section
 o	Form to enter registration information
@@ -195,12 +195,12 @@ o	Shows errors if not successful
 o	Redirects to sign in page if successful
 o	Contains a link to the member terms and conditions page
 o	Member name and password must have at least one lower case letter, at least one upper case letter, at least one number, and at least 8 characters in length
-Use case: member terms and conditions page
+### Use case: member terms and conditions page
 •	Header / navigation links / quote / footer
 •	Main section
 o	A reminder near the top similar to the footer warning that this is a graduate student project, and not a real company or school website
 o	List of some standard website user terms and conditions
-Use case: sign in page & signing out
+### Use case: sign in page & signing out
 •	Header / navigation links / quote / footer
 o	On successful sign in:
 	Sign out option added to the header
@@ -211,7 +211,7 @@ o	Form to enter member name and password
 o	Shows errors if not successful
 o	On successful sign in redirect to student or professor or administration page
 o	Links for forgotten member name and password
-Use case: student page
+### Use case: student page
 •	Header / navigation links / quote / footer
 o	Remove professor page link?
 o	Add navigation links for student services?
@@ -226,7 +226,7 @@ o	Summary table for notices
 	Links to read/write/respond to notices
 o	Search for sections to join by topic or key word or school or professor
 o	Link to update personal information 
-Use case: professor page
+### Use case: professor page
 •	Header / navigation links / quote / footer
 o	Remove student page link?
 o	Add navigation links for professor services?
@@ -246,7 +246,7 @@ o	Summary table for notices
 	Links to read/write/respond to notices
 o	Summary table of tutorial labs personally done by the professor
 o	Link to update personal information
-Use case: administration page
+### Use case: administration page
 •	Header / navigation links / quote / footer
 o	Remove professor & student page links
 o	Add navigation links for administration services??
@@ -262,18 +262,18 @@ o	Links to forms for adding/removing sections
 o	Links for adding/removing professors and students from sections via form or csv file
 o	Links to add/modify tutorial lab information via form or csv file
 o	Access to any other above listed administrative duties
-Use case: quote of the month page
+### Use case: quote of the month page
 •	Header / navigation links / quote / footer
 •	Main section
 o	List of old quotes of the month in chronological order of date posted
 o	Some uplifting images 
 o	Included to encourage members to succeed at their goals
-Use case: bug report page
+### Use case: bug report page
 •	Header / navigation links / quote / footer
 •	Main section
 o	Form to report a bug found in the web pages or in the tutorial labs
 o	Sends a notice to the appropriate administrator type
-Use case actions: visitor & member general items
+## Use case actions: visitor & member general items
 Register for membership
 •	Actor: visitor (not a member)
 o	For becoming a member student or professor only
@@ -326,7 +326,7 @@ o	Add link to footer for a bug report page
 o	Bug report page has a form for reporting bugs
 o	Submitted form results in a notice sent to the appropriate administrative type member
 
-Use case actions: member registration & sign in
+## Use case actions: member registration & sign in
 
 Member sign in
 •	Actor: member (student or professord)
@@ -414,7 +414,7 @@ View administrator page
 •	Actor: administrator
 o	After successful sign in, redirect administrator to the admin page specific to their admin type
 o	different admin types have different permissions that define what will be displayed on their admin type page
-Use case actions: ratings
+## Use case actions: ratings
 
 Rate a tutorial lab
 •	Actor: student
@@ -462,7 +462,7 @@ o	Ratings for tutorial labs
 	Monitor ratings for potential problems or bugs or suggestions, and send print out or copy in email to correct person or department for action
 o	Ratings for sections
 	Reviewed for potential problems or bugs or suggestions, and send print out or copy in email to correct person or department for action
-Use case actions: notices
+## Use case actions: notices
 
 View notices 
 •	Actor: student or professor
@@ -526,7 +526,7 @@ Monitor Notices
 •	Actor: administrator 
 o	List of notices flagged for review for inappropriate content
 o	Block notice if needed by selecting notice and choosing block notice
-Use case actions: sections
+## Use case actions: sections
 
 View personal section memberships
 •	Actor: professor or student 
@@ -576,7 +576,7 @@ o	Correct any errors if found
 •	Actor: website & server
 o	Check form entries for formatting
 o	If ok, modify matching lab or save new lab
-Use case actions: assignments & homework
+## Use case actions: assignments & homework
 
 Assign tutorial lab to a section
 •	Actor: professor
