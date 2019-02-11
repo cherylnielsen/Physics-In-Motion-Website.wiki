@@ -18,11 +18,11 @@ Graduate Project for MS in Computer Science, San Francisco State University, 201
 ### Use case: student member
 * All actions available to visitors (see above list)
 * Membership
-\t * Sign in
-\t * Retrieve personal member name
-\t * Reset personal password
-\t * View personal student information page
-\t * Update personal registration information
+Sign in
+Retrieve personal member name
+Reset personal password
+View personal student information page
+Update personal registration information
 * Notices
 o	View notices from sections (where student is a current member)
 o	Send notices to sections with attachments (where student is a current member)
