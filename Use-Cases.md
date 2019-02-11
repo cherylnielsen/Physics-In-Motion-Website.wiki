@@ -18,39 +18,39 @@ Graduate Project for MS in Computer Science, San Francisco State University, 201
 ### Use case: student member
 * All actions available to visitors (see above list)
 * Membership
-Sign in
-Retrieve personal member name
-Reset personal password
-View personal student information page
-Update personal registration information
+     Sign in
+     Retrieve personal member name
+     Reset personal password
+     View personal student information page
+     Update personal registration information
 * Notices
-o	View notices from sections (where student is a current member)
-o	Send notices to sections with attachments (where student is a current member)
-o	Respond to a received notice
-o	Download notice attachments
-o	Flag a notice for review as inappropriate
-o	Flag received notice as important
-o	Flag send notice as important
-o	Save draft notice
-o	Modify draft notice
+     View notices from sections (where student is a current member)
+     Send notices to sections with attachments (where student is a current member)
+     Respond to a received notice
+     Download notice attachments
+     Flag a notice for review as inappropriate
+     Flag received notice as important
+     Flag send notice as important
+     Save draft notice
+     Modify draft notice
 * Sections
-o	View personal section memberships
-o	Request to join a section
-o	Request to leave a section
+     View personal section memberships
+     Request to join a section
+     Request to leave a section
 * Assignments & homework
-o	View section tutorial lab assignments
-o	View assignment attached notes
-o	Download assignment attached notes
-o	View tutorial lab assignment homework
-o	Download tutorial lab assignment homework
-o	Submit tutorial lab assignment homework
-o	Start a tutorial lab assignment
-o	Resume a tutorial lab assignment in progress
-o	Report tutorial lab bugs
-Ratings
-o	Rate a tutorial lab (available after verified use of the lab)
-o	Rate a section (anonymously)
-o	Flag a rating comment for review as inappropriate
+     View section tutorial lab assignments
+     View assignment attached notes
+     Download assignment attached notes
+     View tutorial lab assignment homework
+     Download tutorial lab assignment homework
+     Submit tutorial lab assignment homework
+     Start a tutorial lab assignment
+     Resume a tutorial lab assignment in progress
+     Report tutorial lab bugs
+* Ratings
+     Rate a tutorial lab (available after verified use of the lab)
+     Rate a section (anonymously)
+     Flag a rating comment for review as inappropriate
 ### Use case: professor member
 •	All actions available to visitors (see above list)
 •	Membership
