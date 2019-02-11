@@ -93,36 +93,36 @@ Graduate Project for MS in Computer Science, San Francisco State University, 201
 * --View list of personal tutorial labs completed
 * --Report tutorial lab bugs
 * **Ratings**
-* --Rate a tutorial lab (available after verified use of the lab by the professor or their section students)
+* --Rate a tutorial lab 
+* --Available after verified use of the lab
 * --Flag a rating comment for review as inappropriate
 ### Use case: administrator member
 * **All actions available to visitors (see above list)**
 * **Membership**
-o	Sign in
-o	Update personal registration information
-o	View the administration information pages specific to that admin type
-	Different admin types have different permissions
-	Admin type = “admin” currently for all administrators
-o	Add new administrator members
+* --Sign in
+* --Update personal registration information
+* --View the administration information pages specific to that admin type 
+* --Different admin types have different permissions
+* --Admin type = “admin” currently for all administrators
+* --Add new administrator members
 * **Sections**
-o	Add new sections
-o	Modify section information
-o	Add student(s) to section
-o	Drop student from section
-o	Add professor as section mentor
-o	Remove professor from section mentor
-o	Make changes via website forms or using csv list 
-	(csv = comma separated values)
+* --Add new sections
+* --Modify section information
+* --Add student(s) to section
+* --Drop student from section
+* --Add professor as section mentor
+* --Remove professor from section mentor
+* --Make changes via website forms or using csv list (csv = comma separated values)
 * **Add/modify tutorial lab descriptions**
-o	Make changes via website forms or using csv list 
+* --Make changes via website forms or using csv list 
 * **Notices**
-o	Send and receive notices to/from sections or professor with attachments
-o	Monitor notices for inappropriate comments 
-o	Receive bug report notices from visitors and members
+* --Send and receive notices to/from sections or professor with attachments
+* --Monitor notices for inappropriate comments 
+* --Receive bug report notices from visitors and members
 * **Ratings (tutorial labs and sections)**
-o	Monitor ratings for potential problems or bugs or suggestions
-o	Respond to member comments in ratings
-o	Monitor ratings for inappropriate comments
+* --Monitor ratings for potential problems or bugs or suggestions
+* --Respond to member comments in ratings
+* --Monitor ratings for inappropriate comments
 ### Use case: all web pages
 * **Header **
 o	Name of project (this also acts as a link to home page)
