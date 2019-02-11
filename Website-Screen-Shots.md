@@ -6,7 +6,7 @@ Graduate Project for MS in Computer Science, San Francisco State University, 201
 This is a work in progress, so expect frequent changes to these images as the planned features become implemented.
 
 ## Home Page
-![home page](wiki-images/home page top.png)
+![home page](Physics-In-Motion-Website/wiki-images/home page top.png)
 ## Tutorial Labs
 
 ## Lab Information
