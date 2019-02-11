@@ -12,3 +12,4 @@ Final documentation will be added to the Physics in Motion Website when it goes 
 * Website Screen Shots - version 2/10/2019
 * Use Cases - version 2/10/2019
 * Class Diagrams - version 2/10/2019
+* MySQL EER Database Diagram - version 2/7/2019
