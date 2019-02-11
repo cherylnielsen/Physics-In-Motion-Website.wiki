@@ -6,7 +6,7 @@ Graduate Project for MS in Computer Science, San Francisco State University, 201
 This is a work in progress, so expect frequent changes to these images as the planned features become implemented.
 
 ## Home Page
-[[wiki-images/home page top.png]]
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt='home page']]
 ## Tutorial Labs
 
 ## Lab Information
