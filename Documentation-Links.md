@@ -2,8 +2,8 @@
 An interactive 3D Tutorial Lab experience for undergraduate students in Physics and Engineering.
 Graduate Project for MS in Computer Science, San Francisco State University, 2019
 ***
-Documentation is available on Google Drive currently.  
-Final documentation will later be added to the Physics in Motion Website when it goes live.
+Documentation during project development is currently available on Google Drive.  
+Final documentation will be added to the Physics in Motion Website when it goes live.
 
 [Physics in Motion Documentation on Google Drive](https://drive.google.com/drive/folders/0B72BZZbFN92DM1l5aFRZM3ltdzA)
 
