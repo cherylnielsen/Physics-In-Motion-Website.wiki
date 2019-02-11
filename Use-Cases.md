@@ -60,41 +60,41 @@ Graduate Project for MS in Computer Science, San Francisco State University, 201
 * --View personal professor information page
 * --Update personal registration information
 * **Notices**
-o	View notices from sections (where professor is a current member)
-o	Send notices to sections with attachments (where professor is a current member)
-o	View notices from administrator
-o	Send notices to administrator with attachments
-o	Download notice attachments
-o	Respond to a received notice
-o	Flag a notice for review as inappropriate
-o	Flag received notice as important
-o	Flag send notice as important
-o	Save draft notice
-o	Modify draft notice
+* --View notices from sections (where professor is a current member)
+* --Send notices to sections with attachments (where professor is a current member)
+* --View notices from administrator
+* --Send notices to administrator with attachments
+* --Download notice attachments
+* --Respond to a received notice
+* --Flag a notice for review as inappropriate
+* --Flag received notice as important
+* --Flag send notice as important
+* --Save draft notice
+* --Modify draft notice
 * **Sections**
-o	View personal section memberships
-o	Request to mentor a section
-o	Request to stop mentoring a section
+* --View personal section memberships
+* --Request to mentor a section
+* --Request to stop mentoring a section
 * **Assignments & homework**
-o	Assign tutorial labs to a section
-o	Attach notes to an assignment
-o	Modify assignments and note attachments
-o	View section tutorial lab assignments
-o	View assignment attached notes
-o	Download assignment attached notes
-o	View tutorial lab assignment submitted homework
-o	Download tutorial lab submitted assignment homework
-o	Assign points earned to submitted homework
-o	View a report of the frequent problems encountered by the students of a particular section had with a particular tutorial lab. 
-o	Download the reports of the frequent problems encountered. 
+* --Assign tutorial labs to a section
+* --Attach notes to an assignment
+* --Modify assignments and note attachments
+* --View section tutorial lab assignments
+* --View assignment attached notes
+* --Download assignment attached notes
+* --View tutorial lab assignment submitted homework
+* --Download tutorial lab submitted assignment homework
+* --Assign points earned to submitted homework
+* --View a report of the frequent problems encountered by the students of a particular section had with a particular tutorial lab. 
+* --Download the reports of the frequent problems encountered. 
 * **Tutorial labs**
-o	Start any tutorial lab
-o	Resume a tutorial lab in progress
-o	View list of personal tutorial labs completed
-o	Report tutorial lab bugs
+* --Start any tutorial lab
+* --Resume a tutorial lab in progress
+* --View list of personal tutorial labs completed
+* --Report tutorial lab bugs
 * **Ratings**
-o	Rate a tutorial lab (available after verified use of the lab by the professor or their section students)
-o	Flag a rating comment for review as inappropriate
+* --Rate a tutorial lab (available after verified use of the lab by the professor or their section students)
+* --Flag a rating comment for review as inappropriate
 ### Use case: administrator member
 * **All actions available to visitors (see above list)**
 * **Membership**
