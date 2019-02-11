@@ -9,7 +9,8 @@ This is a work in progress, so expect frequent changes to these images as the pl
 [[https://github.com/cherylnielsen/Physics-In-Motion-Website/blob/master/wiki-images/homepagetop.PNG|alt='home page']]
 [[https://github.com/cherylnielsen/Physics-In-Motion-Website/blob/master/wiki-images/homepagebottom.PNG|alt='home page']]
 ## Tutorial Labs
-[[https://github.com/cherylnielsen/Physics-In-Motion-Website/blob/master/wiki-images/tutoriallabpage.PNG|alt='home page']]## Lab Information
+[[https://github.com/cherylnielsen/Physics-In-Motion-Website/blob/master/wiki-images/tutoriallabpage.PNG|alt='home page']]
+## Lab Information
 [[https://github.com/cherylnielsen/Physics-In-Motion-Website/blob/master/wiki-images/labinfopagetop.PNG|alt='home page']]
 [[https://github.com/cherylnielsen/Physics-In-Motion-Website/blob/master/wiki-images/labinfopagebottom.PNG|alt='home page']]
 ## Member Registration Form
