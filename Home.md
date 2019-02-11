@@ -48,15 +48,15 @@ Each of the following milestones is assumed to include most of the following ste
 * Deployment of software onto the Cloud
 * Documentation of software on the Wiki Pages
 
-Milestones:
+Milestones - Updated 2/10/2019
 
-* Web Pages 12 / 10 / 2018
-* Lobby 2 / 1 / 2019
-* Generic Lab 3 / 1 / 2019
-* First Tutorial Lab 4 / 1 / 2019
-* Second Tutorial Lab 5 / 1 / 2019
-* Third Tutorial Lab 6 / 1 / 2019
-* Fourth Tutorial Lab - (only if time permits) 7 / 1 / 2019
-* Project Report and Presentation 8 / 1 / 2019
+* Web Pages 3/1/2019
+* Lobby 3/1/2019
+* Generic Lab 4/1/2019
+* First Tutorial Lab 5/1/2019
+* Second Tutorial Lab 6/1/2019
+* Third Tutorial Lab 7/1/2019
+* Fourth Tutorial Lab - (only if time permits) 8/1/2019
+* Project Report and Presentation 8/1/2019
 
 
