@@ -2,28 +2,28 @@
 An interactive 3D Tutorial Lab experience for undergraduate students in Physics and Engineering.
 Graduate Project for MS in Computer Science, San Francisco State University, 2019
 ***
-Primary use cases
+## Primary use cases
 
-Use case: visitor (not a member)
-•	Register for membership
-•	View home page with introduction
-•	View tutorial lab lists
-•	View specific tutorial lab information
-•	Search for tutorial lab by topic
-•	View current quote of the month
-•	View past quotes of the month
-•	View membership terms & conditions
-•	Print nicely formatted web pages
-•	Report website bugs
-Use case: student member
-•	All actions available to visitors (see above list)
-•	Membership
-o	Sign in
-o	Retrieve personal member name
-o	Reset personal password
-o	View personal student information page
-o	Update personal registration information
-•	Notices
+### Use case: visitor (not a member)
+* Register for membership
+* View home page with introduction
+* View tutorial lab lists
+* View specific tutorial lab information
+* Search for tutorial lab by topic
+* View current quote of the month
+* View past quotes of the month
+* View membership terms & conditions
+* Print nicely formatted web pages
+* Report website bugs
+### Use case: student member
+* All actions available to visitors (see above list)
+* Membership
+\t * Sign in
+\t * Retrieve personal member name
+\t * Reset personal password
+\t * View personal student information page
+\t * Update personal registration information
+* Notices
 o	View notices from sections (where student is a current member)
 o	Send notices to sections with attachments (where student is a current member)
 o	Respond to a received notice
@@ -33,11 +33,11 @@ o	Flag received notice as important
 o	Flag send notice as important
 o	Save draft notice
 o	Modify draft notice
-•	Sections
+* Sections
 o	View personal section memberships
 o	Request to join a section
 o	Request to leave a section
-•	Assignments & homework
+* Assignments & homework
 o	View section tutorial lab assignments
 o	View assignment attached notes
 o	Download assignment attached notes
@@ -47,7 +47,7 @@ o	Submit tutorial lab assignment homework
 o	Start a tutorial lab assignment
 o	Resume a tutorial lab assignment in progress
 o	Report tutorial lab bugs
-•	Ratings
+Ratings
 o	Rate a tutorial lab (available after verified use of the lab)
 o	Rate a section (anonymously)
 o	Flag a rating comment for review as inappropriate
