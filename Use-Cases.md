@@ -16,50 +16,50 @@ Graduate Project for MS in Computer Science, San Francisco State University, 201
 * Print nicely formatted web pages
 * Report website bugs
 ### Use case: student member
-* All actions available to visitors (see above list)
-* Membership
-     Sign in
-     Retrieve personal member name
-     Reset personal password
-     View personal student information page
-     Update personal registration information
-* Notices
-     View notices from sections (where student is a current member)
-     Send notices to sections with attachments (where student is a current member)
-     Respond to a received notice
-     Download notice attachments
-     Flag a notice for review as inappropriate
-     Flag received notice as important
-     Flag send notice as important
-     Save draft notice
-     Modify draft notice
-* Sections
-     View personal section memberships
-     Request to join a section
-     Request to leave a section
-* Assignments & homework
-     View section tutorial lab assignments
-     View assignment attached notes
-     Download assignment attached notes
-     View tutorial lab assignment homework
-     Download tutorial lab assignment homework
-     Submit tutorial lab assignment homework
-     Start a tutorial lab assignment
-     Resume a tutorial lab assignment in progress
-     Report tutorial lab bugs
-* Ratings
-     Rate a tutorial lab (available after verified use of the lab)
-     Rate a section (anonymously)
-     Flag a rating comment for review as inappropriate
+* **All actions available to visitors (see above list)**
+* **Membership**
+* --Sign in
+* --Retrieve personal member name
+* --Reset personal password
+* --View personal student information page
+* --Update personal registration information
+* **Notices**
+* --View notices from sections (where student is a current member)
+* --Send notices to sections with attachments (where student is a current member)
+* --Respond to a received notice
+* --Download notice attachments
+* --Flag a notice for review as inappropriate
+* --Flag received notice as important
+* --Flag send notice as important
+* --Save draft notice
+* --Modify draft notice
+* **Sections**
+* --View personal section memberships
+* --Request to join a section
+* --Request to leave a section
+* **Assignments & homework**
+* --View section tutorial lab assignments
+* --View assignment attached notes
+* --Download assignment attached notes
+* --View tutorial lab assignment homework
+* --Download tutorial lab assignment homework
+* --Submit tutorial lab assignment homework
+* --Start a tutorial lab assignment
+* --Resume a tutorial lab assignment in progress
+* --Report tutorial lab bugs
+* **Ratings**
+* --Rate a tutorial lab (available after verified use of the lab)
+* --Rate a section (anonymously)
+* --Flag a rating comment for review as inappropriate
 ### Use case: professor member
-•	All actions available to visitors (see above list)
-•	Membership
-o	Sign in
-o	Retrieve personal member name
-o	Reset personal password
-o	View personal professor information page
-o	Update personal registration information
-•	Notices
+* **All actions available to visitors (see above list)**
+* **Membership**
+* --Sign in
+* --Retrieve personal member name
+* --Reset personal password
+* --View personal professor information page
+* --Update personal registration information
+* **Notices**
 o	View notices from sections (where professor is a current member)
 o	Send notices to sections with attachments (where professor is a current member)
 o	View notices from administrator
@@ -71,11 +71,11 @@ o	Flag received notice as important
 o	Flag send notice as important
 o	Save draft notice
 o	Modify draft notice
-•	Sections
+* **Sections**
 o	View personal section memberships
 o	Request to mentor a section
 o	Request to stop mentoring a section
-•	Assignments & homework
+* **Assignments & homework**
 o	Assign tutorial labs to a section
 o	Attach notes to an assignment
 o	Modify assignments and note attachments
@@ -87,24 +87,24 @@ o	Download tutorial lab submitted assignment homework
 o	Assign points earned to submitted homework
 o	View a report of the frequent problems encountered by the students of a particular section had with a particular tutorial lab. 
 o	Download the reports of the frequent problems encountered. 
-•	Tutorial labs
+* **Tutorial labs**
 o	Start any tutorial lab
 o	Resume a tutorial lab in progress
 o	View list of personal tutorial labs completed
 o	Report tutorial lab bugs
-•	Ratings
+* **Ratings**
 o	Rate a tutorial lab (available after verified use of the lab by the professor or their section students)
 o	Flag a rating comment for review as inappropriate
 ### Use case: administrator member
-•	All actions available to visitors (see above list)
-•	Membership
+* **All actions available to visitors (see above list)**
+* **Membership**
 o	Sign in
 o	Update personal registration information
 o	View the administration information pages specific to that admin type
 	Different admin types have different permissions
 	Admin type = “admin” currently for all administrators
 o	Add new administrator members
-•	Sections
+* **Sections**
 o	Add new sections
 o	Modify section information
 o	Add student(s) to section
@@ -113,39 +113,39 @@ o	Add professor as section mentor
 o	Remove professor from section mentor
 o	Make changes via website forms or using csv list 
 	(csv = comma separated values)
-•	Add/modify tutorial lab descriptions
+* **Add/modify tutorial lab descriptions**
 o	Make changes via website forms or using csv list 
-•	Notices
+* **Notices**
 o	Send and receive notices to/from sections or professor with attachments
 o	Monitor notices for inappropriate comments 
 o	Receive bug report notices from visitors and members
-•	Ratings (tutorial labs and sections)
+* **Ratings (tutorial labs and sections)**
 o	Monitor ratings for potential problems or bugs or suggestions
 o	Respond to member comments in ratings
 o	Monitor ratings for inappropriate comments
 ### Use case: all web pages
-•	Header 
+* **Header **
 o	Name of project (this also acts as a link to home page)
 o	Links to sign in & sign out
 o	Link to register as a new member
 o	Welcome member by name
-•	Navigation links for other pages
+* **Navigation links for other pages**
 o	Home
 o	Tutorial labs
 o	Student page
 o	Professor page
 o	Admin pages (only if admin signed in)
 o	Other??
-•	Quote of the month (most web pages)
+* **Quote of the month (most web pages)**
 o	Link to view past quotes of the month
-•	Main section
+* **Main section**
 o	Main content for that web page
-•	Footer
+* **Footer**
 o	Legal statement re student project
 o	Links to GitHub & SFSU
 ### Use case: home page (index page)
-•	Header / navigation links / quote / footer
-•	Main section
+* **Header / navigation links / quote / footer**
+* **Main section**
 o	Project summary with tutorial lab images
 o	List of new tutorial labs 
 	Link for more information 
@@ -155,8 +155,8 @@ o	List of new tutorial labs
 	Average student rating for the lab
 	Average professor rating for the lab
 ### Use case: tutorial lab list page
-•	Header / navigation links / quote / footer
-•	Main section
+* **Header / navigation links / quote / footer**
+* **Main section**
 o	Grid of all tutorial labs 
 	Grouped by topic
 	Search for lab by key words or topic
@@ -168,8 +168,8 @@ o	For each tutorial lab
 	Average student rating for the lab
 	Average professor rating for the lab
 ### Use case: tutorial lab information page
-•	Header / navigation links / quote / footer
-•	Main section
+* **Header / navigation links / quote / footer**
+* **Main section**
 o	Link to start the lab?
 o	Brief lab description
 o	Images of the lab
@@ -183,8 +183,8 @@ o	Key equations
 o	Full description
 o	Lab instructions
 ### Use case: registration page
-•	Header / navigation links / quote / footer
-•	Main section
+* **Header / navigation links / quote / footer**
+* **Main section**
 o	Form to enter registration information
 	First & last name
 	Email
@@ -196,29 +196,29 @@ o	Redirects to sign in page if successful
 o	Contains a link to the member terms and conditions page
 o	Member name and password must have at least one lower case letter, at least one upper case letter, at least one number, and at least 8 characters in length
 ### Use case: member terms and conditions page
-•	Header / navigation links / quote / footer
-•	Main section
+* **Header / navigation links / quote / footer**
+* **Main section**
 o	A reminder near the top similar to the footer warning that this is a graduate student project, and not a real company or school website
 o	List of some standard website user terms and conditions
 ### Use case: sign in page & signing out
-•	Header / navigation links / quote / footer
+* **Header / navigation links / quote / footer**
 o	On successful sign in:
 	Sign out option added to the header
 	Sign in & registration links removed from the header
 	Welcome added to the header
-•	Main section
+* **Main section**
 o	Form to enter member name and password
 o	Shows errors if not successful
 o	On successful sign in redirect to student or professor or administration page
 o	Links for forgotten member name and password
 ### Use case: student page
-•	Header / navigation links / quote / footer
+* **Header / navigation links / quote / footer**
 o	Remove professor page link?
 o	Add navigation links for student services?
-•	Main section - if not signed in as a student
+* **Main section - if not signed in as a student**
 o	Give generic description of what it would contain if signed in?
 o	Or prevent viewing?
-•	Main section - signed in student
+* **Main section - signed in student**
 o	List of sections where student is currently a member
 o	Summary table for each section listing tutorial labs assigned
 	Links to view/download/submit assignment/homework information for each section
@@ -227,13 +227,13 @@ o	Summary table for notices
 o	Search for sections to join by topic or key word or school or professor
 o	Link to update personal information 
 ### Use case: professor page
-•	Header / navigation links / quote / footer
+* **Header / navigation links / quote / footer**
 o	Remove student page link?
 o	Add navigation links for professor services?
-•	Main section - if not signed in as a professor
+* **Main section - if not signed in as a professor**
 o	Give generic description of what it would contain if signed in?
 o	Or prevent viewing?
-•	Main section - signed in professor
+* **Main section - signed in professor**
 o	List of sections where professor is currently a member
 	Link to request new section
 	Link to assign a tutorial lab
@@ -247,12 +247,12 @@ o	Summary table for notices
 o	Summary table of tutorial labs personally done by the professor
 o	Link to update personal information
 ### Use case: administration page
-•	Header / navigation links / quote / footer
+* **Header / navigation links / quote / footer**
 o	Remove professor & student page links
 o	Add navigation links for administration services??
-•	Main section - if not signed in as an administrator
+* **Main section - if not signed in as an administrator**
 o	Page is not accessible
-•	Main section - signed in administrator
+* **Main section - signed in administrator**
 o	Possible different services/pages depending on type of administrator
 o	Summary table for notices sent & received
 	Links to read/write/respond to notices
@@ -263,19 +263,19 @@ o	Links for adding/removing professors and students from sections via form or cs
 o	Links to add/modify tutorial lab information via form or csv file
 o	Access to any other above listed administrative duties
 ### Use case: quote of the month page
-•	Header / navigation links / quote / footer
-•	Main section
+* **Header / navigation links / quote / footer**
+* **Main section**
 o	List of old quotes of the month in chronological order of date posted
 o	Some uplifting images 
 o	Included to encourage members to succeed at their goals
 ### Use case: bug report page
-•	Header / navigation links / quote / footer
-•	Main section
+* **Header / navigation links / quote / footer**
+* **Main section**
 o	Form to report a bug found in the web pages or in the tutorial labs
 o	Sends a notice to the appropriate administrator type
 ## Use case actions: visitor & member general items
 Register for membership
-•	Actor: visitor (not a member)
+* **Actor: visitor (not a member)**
 o	For becoming a member student or professor only
 o	Visitors cannot register as an administrator
 o	Enter personal information into form
@@ -283,45 +283,45 @@ o	Enter personal information into form
 o	Enter member name and password to be used for signing in
 o	Enter two security question/answers to be used if needed
 o	Retry if needed due to errors displayed
-•	Actor: website & server
+* **Actor: website & server**
 o	Check form entries for formatting and duplications
 o	If ok, save information to database tables for members
 o	If ok, redirect new member to sign in page
 View home page with introduction
-•	Actor: visitor or member
+* **Actor: visitor or member**
 o	Navigate to home page from navigation list or header logo link
 View tutorial lab lists
-•	Actor: visitor or member
+* **Actor: visitor or member**
 o	Navigate to tutorial lab list page from navigation list
 View specific tutorial lab information
-•	Actor: visitor or member
+* **Actor: visitor or member**
 o	Navigate to specific tutorial lab page
 	From tutorial lab short description on tutorial lab list page
 	Or from home page list of new labs
 	Or from link in assignment list on student page or professor page
 	Or from search results on tutorial lab list page or professor page
 Search for tutorial lab by topic
-•	Actor: visitor or member
+* **Actor: visitor or member**
 o	Search by topic or key words from a text box
 	Located on the tutorial lab list page or the professor page
 	Auto populates possible text matches from the tutorial lab table in the database
 View current quote of the month
-•	Actor: visitor or member
+* **Actor: visitor or member**
 o	Posted on the side of most web pages or near the main navigation
 View past quotes of the month
-•	Actor: visitor or member
+* **Actor: visitor or member**
 o	Navigate to previous quotes page from link under the current quote of the month
 View membership terms & conditions
-•	Actor: visitor or member
+* **Actor: visitor or member**
 o	Navigate to the member terms and conditions page from a link in the main navigation
 o	Possible extra link on the registration page?
 Print web pages
-•	Actor: visitor or member
+* **Actor: visitor or member**
 o	From the web browser menu print a nicely formatted easily readable page
 o	Printed page should use a simplified header to reduce colored ink use in printing
 o	Printed page should not include main navigation links or other unnecessary elements
 Report website & tutorial lab bugs
-•	Actor: visitor or member
+* **Actor: visitor or member**
 o	Add link to footer for a bug report page
 o	Bug report page has a form for reporting bugs
 o	Submitted form results in a notice sent to the appropriate administrative type member
@@ -329,10 +329,10 @@ o	Submitted form results in a notice sent to the appropriate administrative type
 ## Use case actions: member registration & sign in
 
 Member sign in
-•	Actor: member (student or professord)
+* **Actor: member (student or professor)**
 o	Enter member name and password
 o	Retry if needed due to errors displayed
-•	Actor: website & server
+* **Actor: website & server**
 o	Check form entries for formatting
 o	If ok, look at database for matching member
 o	If found, 
@@ -340,29 +340,29 @@ o	If found,
 	Remove inappropriate links from main navigation?
 	Redirect member to personal student/professor/administrator page
 View personal page
-•	Actor: member (student or professor only)
+* **Actor: member (student or professor only)**
 o	Navigate to home page from navigation list
 o	Or redirect member to personal page from successful sign in
 Retrieve personal member name
-•	Actor: member (student or professor or administrator)
+* **Actor: member (student or professor or administrator)**
 o	Click link from sign in page to go to retrieve member name page
 o	Use form to enter information to verify user
 	First and last name, email, school, student or professor
 	Answer two security questions
-•	Actor: website & server
+* **Actor: website & server**
 o	Check form entries for formatting
 o	If ok, look at database for matching member
 o	If found,
 	Display member name and link to sign in page
 Reset personal password
-•	Actor: member (student or professor or administrator)
+**Actor: member (student or professor or administrator)**
 o	Click link from sign in page to go to reset password page
 o	Or click link on personal information page
 o	Use form to enter information to verify user
 	Member name
 	First and last name, email, school, student or professor
 	Answer two security questions
-•	Actor: website & server
+* **Actor: website & server**
 o	Check form entries for formatting
 o	If ok, look at database for matching member
 o	If found,
