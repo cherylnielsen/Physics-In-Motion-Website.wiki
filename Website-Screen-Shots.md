@@ -1,6 +1,5 @@
-# Physics in Motion
-### An interactive 3D Tutorial Lab experience for undergraduate students in Physics and Engineering.
-## by Cheryl Nielsen
+## Physics in Motion by Cheryl Nielsen
+An interactive 3D Tutorial Lab experience for undergraduate students in Physics and Engineering.
 Graduate Project for MS in Computer Science, San Francisco State University, 2019
 ***
 This is a work in progress, so expect frequent changes to these images as the planned features become implemented.
